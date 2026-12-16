@@ -1,0 +1,18 @@
+[project]
+name = "LiveCold"
+version = "0.1.0"
+description = "LiveCold — real-time cold chain intelligence platform: IoT monitoring, anomaly filtering, diversion decisions, and Pathway-powered SOP retrieval."
+readme = "README.md"
+requires-python = ">=3.11"
+# Keep in sync with requirements-slim.txt (the install path used by the
+# README quick start and the Dockerfile).
+dependencies = [
+    "pathway",
+    "python-dotenv",
+    "paho-mqtt",
+    "sentence-transformers",
+    "litellm",
+    "flask",
+    "requests",
+    "tiktoken",
+]
